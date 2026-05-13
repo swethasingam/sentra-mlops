@@ -1,3 +1,17 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+.DS_Store
+.databricks/
+*.log
+
+
+
+
+
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
